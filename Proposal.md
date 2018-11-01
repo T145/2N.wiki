@@ -25,23 +25,17 @@ There can be a variety of difficulties, from 1024 to 8,192. The table below illu
 8192 | 6x6
 
 
-CONTROLS:
-Keyboard:
-Use the WASD or arrow keys to move tiles around the grid.
-Swipes and Figure Taps:
-Swipe in the direction of your choice to move the tiles around the grid in that direction.
+### Controls
+* Keyboard: Use the WASD or arrow keys to move tiles around the grid.
+* Swipes and Figure Taps: Swipe in the direction of your choice to move the tiles around the grid in that direction.
 
-TECHNICAL ASPECT:
+### Technical Aspect
 This game will run on Windows 10 and will have a GUI interface using Xamarin forms or a web-based medium. It will have a Home Screen to allow the user to select their game version and to load a game.  The home screen will also have buttons to a tutorial screen and a settings screen.
 
 
 
 SKETCH:
-    Home Screen:    
-    Game Screen:
-    Results Screen:
 
-    Version screen:
 
     
 FEATURES:
