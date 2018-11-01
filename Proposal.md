@@ -19,8 +19,8 @@ There can be a variety of difficulties, from 1024 to 8,192. The table below illu
 
 | Highest Tile Size | Grid Size |
 |-------------------|-----------|
-1024 | 3x3
-2048 | 3x3
+1024 | 4x4
+2048 | 4x4
 4096 | 6x6
 8192 | 6x6
 
