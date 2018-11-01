@@ -34,17 +34,21 @@ This game will run on Windows 10 and will have a GUI interface using Xamarin for
 
 
 
-SKETCH:
+### Sketches
+#### Title Screen
+[[https://github.com/125HornetWay/2N/blob/master/wiki/title.jpg|alt=Title Screen Image]]
 
+#### About Screen
+[[https://github.com/125HornetWay/2N/blob/master/wiki/about.jpg|alt=About Screen Image]]
 
-    
-FEATURES:
-    C-LEVEL
-Add the main menu, logo and options.
-    B-LEVEL
-Have the basic game functioning.
-    A-LEVEL
-Add the extra difficulties.
-    BONUS
-Add a dark theme.
+#### Game Screen
+[[https://github.com/125HornetWay/2N/blob/master/wiki/grid.jpg|alt=Game Screen Image]]
+
+#### Score Screen
+[[https://github.com/125HornetWay/2N/blob/master/wiki/score.jpg|alt=Score Screen Image]]
+
+ 
+## Features
+### C-level
+
 
