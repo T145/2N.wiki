@@ -56,17 +56,18 @@ This game will run on Windows 10 and will have a GUI interface using Xamarin for
     * Difficulty levels
     * About screen
     * Sound effects
-    * Game save/load
+    * Game save/load from file
     * Cheat mode (Directly editing tile values)
     * High score
     * Basic game play
+    * Help screen
 ### B-level
 * Timing the game
-* Inverted game play
+* Animated tile movement
+* Network multiplayer Option
 ### A-level
-* Save/load game from file
-* Combo "Power" tiles
+* HoloLens version of the game 
 ### Bonus
 * Dark theme
 * Tile shapes
-* Server / multiplayer competition
+*Combo tiles
