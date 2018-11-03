@@ -64,10 +64,10 @@ This game will run on Windows 10 and will have a GUI interface using Xamarin for
 ### B-level
 * Timing the game
 * Animated tile movement
-* Network multiplayer option
 ### A-level
 * HoloLens version of the game 
 ### Bonus
 * Dark theme
 * Tile shapes
 * Combo tiles
+* Network multiplayer option
