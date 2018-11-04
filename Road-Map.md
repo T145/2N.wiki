@@ -8,11 +8,11 @@
 | Help screen | Required | Dorcas Lanyero | Not Started |
 | Difficulty levels | Required | Dorcas Lanyero| Not Started |
 | Scores | Required | Dorcas Lanyero | Not Started |
-| Hight scores | Required | Dorcas Lanyero | In progress |
+| High scores | Required | Dorcas Lanyero | In progress |
 | Basic game play | Required | Matthew Miller | In Progress |
 | Sound effects | Optional | Matthew Miller | Not Started |
 | Cheat mode | Required | Matthew Miller | Not Started |
-| Gave save/load | Required | Taylor Shuler | In Progress| 
+| Game save/load | Required | Taylor Shuler | In Progress| 
 >**Due**
 >11/12/2018
 >10:00pm
