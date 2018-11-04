@@ -4,34 +4,34 @@
 |**Feature**| **Type** |**Developer**|**Status**|
 |-----------|----------|-------------|----------|
 | Start screen | Required | Dorcas Lanyero | In progress |
-| About screen | Required | Dorcas Lanyero | Not Started |
-| Help screen | Required | Dorcas Lanyero | Not Started |
-| Difficulty levels | Required | Dorcas Lanyero| Not Started |
-| Scores | Required | Dorcas Lanyero | Not Started |
+| About screen | Required | Dorcas Lanyero | Not started |
+| Help screen | Required | Dorcas Lanyero | Not started |
+| Difficulty levels | Required | Dorcas Lanyero| Not started |
+| Scores | Required | Dorcas Lanyero | Not started |
 | High scores | Required | Dorcas Lanyero | In progress |
-| Basic game play | Required | Matthew Miller | In Progress |
-| Sound effects | Optional | Matthew Miller | Not Started |
-| Cheat mode | Required | Matthew Miller | Not Started |
-| Game save/load | Required | Taylor Shuler | In Progress| 
+| Basic game play | Required | Matthew Miller | In progress |
+| Sound effects | Optional | Matthew Miller | Not started |
+| Cheat mode | Required | Matthew Miller | Not started |
+| Game save/load | Required | Taylor Shuler | In progress| 
 >**Due**
 >11/12/2018
 >10:00pm
 ## Beta
 |**Feature**| **Type** |**Developer**|**Status**|
 |-----------|----------|-------------|----------|
-| Game timing| Required | Matthew Miller & Dorcas Lanyero| Not Started |
-| Animated tiles | Required | Matthew Miller & Dorcas Lanyero | Not Started |
-| HoloLens version | Required | Taylor Shuler | In Progress|
+| Game timing| Required | Matthew Miller & Dorcas Lanyero| Not started |
+| Animated tiles | Required | Matthew Miller & Dorcas Lanyero | Not started |
+| HoloLens version | Required | Taylor Shuler | In progress|
 >**Due**
 >11/20/2018
 >10:00pm
 ## Release Candidate
 |**Feature**| **Type** |**Developer**|**Status**|
 |-----------|----------|-------------|----------|
-| Network multiplayer option| Optional | Matthew Miller | Not Started |
-| Combo tiles | Optional | Matthew Miller | Not Started |
-| Tile shapes | Optional | Dorcas Lanyero | Not Started |
-| Dark theme | Optional | Taylor Shuler | Not Started |
+| Network multiplayer option| Optional | Matthew Miller | Not started |
+| Combo tiles | Optional | Matthew Miller | Not started |
+| Tile shapes | Optional | Dorcas Lanyero | Not started |
+| Dark theme | Optional | Taylor Shuler | Not started |
 >**Due**
 >11/30/2018
 >10:00pm
