@@ -1,7 +1,7 @@
-# Game Specification UNFINISHED
+# Game Specification
 Author: Matthew Miller
-Date: 11-2-2018
-Version: 1.0 rev1
+Date: 11-4-2018
+Version: 1.0 rev2
 
 ## Project Description
 This design document describes 2^N^, a simple 2D, skill-based tile game based off the game [2048](https://play2048.co/).  This implementation includes several innovations including multiple levels of difficulty (hence the name), networked multi-player speed competitions, and support for multiple platforms.
@@ -15,8 +15,6 @@ The game itself is played on a tiled grid, the size of which is determined by th
 | 2048              | 4x4       |
 | 4096              | 6x6       |
 | 8192              | 6x6       |
-
-## Theme
 
 ## Gameplay
 
@@ -48,6 +46,10 @@ As the game progresses, eventually the board will fill up with tiles that cannot
 It is possible to attain a tile with a higher value than the maximum tile value.  If a tile with a number close enough to the maximum value becomes a power tile, the resulting value will be greater than the maximum value.  The behavior of the game is the same as if the maximum value had been attained, and the higher score is recorded.
 
 ## Art Style
+The game is themed in a cartoon, medieval style.  Tiles move across a board laid out on top of a drawing of a medieval castle.  Animations behave similarly to a 2D version of Clash of Clans.
+
+[[https://github.com/125HornetWay/2N/blob/master/wiki/game-screen.png|alt=Game mockup]]
+
 Assets: https://www.kenney.nl/assets/platformer-pack-medieval
 
 ## Music and Sounds
