@@ -14,11 +14,11 @@ This is a child class to the Game class. This class changes the game state in to
 #### Methods
  * **ActivateCheatMode:** Put the game in a cheat mode and activates some aspects of the views on the game boad. i.e The tiles allow a player to directly type in a value.
  * **DeactivateCheatMode:** Reverts the game to the normal mode.
-###Tiles
+### Tiles
 This class manupulates the attributes of the tiles that are on the game board such as their color and ther value.
-####Methods
+#### Methods
  * **GetColor:** Picks and assigns a color to a tile on the board.
-###ServerManager
+### ServerManager
 This class handles all of the server side networked game scenarios. The class is in charge of waiting for any client that may be wanting to play the game online and handles the clients requests accordingly.
 #### Instance Variables
 * **Port:** Dedicates a port to this server communication.
