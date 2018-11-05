@@ -1,1 +1,1 @@
-TODO
+In order to serialize a game object, the game state is saved as a string to be persisted through game sessions. This string is represented in XML format. An extra interface (`IGameData`) is used to provide a coherent interface for where serialization should occur.
