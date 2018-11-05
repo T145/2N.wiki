@@ -22,7 +22,7 @@ This class manupulates the attributes of the tiles that are on the game board su
 This class handles all of the server side networked game scenarios. The class is in charge of waiting for any client that may be wanting to play the game online and handles the clients requests accordingly.
 #### Instance Variables
 * **Port:** Dedicates a port to this server communication.
-* **TcpListener:** Recieves all communication from the clients.
+* **TcpListener:** Recieves all communication from the clients. Several clients can connect at the same time and this server class should be able to handle all of the clients independently and handle race.
 #### Methods
 * **WaitForClient:** Waits for a client to connect and creates a client instance.
 * **Handle client:** Handles client requests and sends feedback to client.
