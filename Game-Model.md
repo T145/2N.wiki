@@ -9,9 +9,9 @@ This is the central model class which consists of actual game state.This class d
 * **ShitTiles:**Shifts the tiles to what ever direction specifies by player input and updates the model.
 * **Save:**Pause the game and saves the current game state.
 * **Load:**Retrieves the saved game state and Loads it again.
-###CheatMode
+### CheatMode
 This is a child class to the Game class. This class changes the game state in to a cheat mode by allowing user to directly manupulate certain input such as the value of the tiles which is not acceptable in the acctual game.
-####Methods
+#### Methods
  * **ActivateCheatMode:** Put the game in a cheat mode and activates some aspects of the views on the game boad. i.e The tiles allow a player to directly type in a value.
  * **DeactivateCheatMode:** Reverts the game to the normal mode.
 ###Tiles
