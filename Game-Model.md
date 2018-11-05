@@ -1,21 +1,21 @@
 ### Model UML Class Diagram 
 [[https://github.com/125HornetWay/2N/blob/master/wiki/ModelUML.png|Model UML class diagram ]]
 >## Game
-This is the central model class which consists of actual game state.This class does most of the game logic such as the generation of the tiles, generation of values and movement of tiles.This class also handles updating of the values that correspond to the different instance variables and views. 
+This is the central model class which consists of the actual game state.This class does most of the game logic such as the generation of the tiles, generation of tile values and movement of tiles.This class also handles updating of the values that correspond to the different instance variables and views. 
 #### Instance Variables
-* **Tiles:** Holds all th tiles on the game board
+* **Tiles:** Holds all the tiles on the game board
 #### Methods
 * **PlaceTiles:** Generates all the tiles to be placed on the game board.
-* **ShitTiles:** Shifts the tiles to what ever direction specifies by player input and updates the model.
-* **Save:** Pause the game and saves the current game state.
+* **ShitTiles:** Shifts the tiles to what ever direction specified by player input and updates the model.
+* **Save:** Pauses the game and saves the current game state.
 * **Load:** Retrieves the saved game state and Loads it again.
 >## CheatMode
-This is a child class to the Game class. This class changes the game state in to a cheat mode by allowing user to directly manupulate certain input such as the value of the tiles which is not acceptable in the acctual game.
+This is a child to the Game class. This class changes the game state in to a cheat mode by allowing user to directly manupulate certain input such as the value of the tiles which is not acceptable in the acctual game.
 #### Methods
- * **ActivateCheatMode:** Put the game in a cheat mode and activates some aspects of the views on the game boad. i.e The tiles allow a player to directly type in a value.
+ * **ActivateCheatMode:** Puts the game in a cheat mode and activates some aspects of the views on the game boad. i.e The tiles allow a player to directly type in a value.
  * **DeactivateCheatMode:** Reverts the game to the normal mode.
 >## Tiles
-This class manupulates the attributes of the tiles that are on the game board such as their color and ther value.
+This class manupulates the attributes of the tiles that are on the game board such as their color and their value.
 #### Methods
  * **GetColor:** Picks and assigns a color to a tile on the board.
 >## ServerManager
