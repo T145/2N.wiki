@@ -3,11 +3,11 @@
 ###Game
 This is the central model class which consists of actual game state.This class does most of the game logic such as the generation of the tiles, generation of values and movement of tiles.This class also handles updating of the values that correspond to the different instance variables and views. 
 ####Instance Variables
-* ** Tiles: ** Holds all th tiles on the game board
+* **Tiles:** Holds all th tiles on the game board
 #### Methods
-* **PlaceTiles:**Generates all the tiles to be placed on the game board.
-* **ShitTiles:**Shifts the tiles to what ever direction specifies by player input and updates the model.
-* **Save:**Pause the game and saves the current game state.
+* **PlaceTiles:** Generates all the tiles to be placed on the game board.
+* **ShitTiles:** Shifts the tiles to what ever direction specifies by player input and updates the model.
+* **Save:** Pause the game and saves the current game state.
 * **Load:**Retrieves the saved game state and Loads it again.
 ### CheatMode
 This is a child class to the Game class. This class changes the game state in to a cheat mode by allowing user to directly manupulate certain input such as the value of the tiles which is not acceptable in the acctual game.
