@@ -3,7 +3,7 @@
 ###Game
 This is the central model class which consists of actual game state.This class does most of the game logic such as the generation of the tiles, generation of values and movement of tiles.This class also handles updating of the values that correspond to the different instance variables and views. 
 ####Instance Variables
-* **Tiles:** Holds all th tiles on the game board
+* ** Tiles: ** Holds all th tiles on the game board
 #### Methods
 * **PlaceTiles:**Generates all the tiles to be placed on the game board.
 * **ShitTiles:**Shifts the tiles to what ever direction specifies by player input and updates the model.
