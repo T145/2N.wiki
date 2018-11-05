@@ -1,1 +1,4 @@
-Welcome to the 2N wiki!
+* [[Game Model]]
+* [[Game Specification]]
+* [[Road Map]]
+* [[Serialization Design]]
