@@ -9,7 +9,7 @@
 | Difficulty levels | Required | Dorcas Lanyero| Not started |
 | Scores | Required | Dorcas Lanyero | Not started |
 | High scores | Required | Dorcas Lanyero | In progress |
-| Basic game play | Required | Matthew Miller | In progress |
+| Basic game play | Required | Matthew Miller & Taylor Shuler | In progress |
 | Sound effects | Optional | Matthew Miller | Not started |
 | Cheat mode | Required | Matthew Miller | Not started |
 | Game save/load | Required | Taylor Shuler | In progress| 
