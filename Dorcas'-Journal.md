@@ -6,4 +6,4 @@
 | High score|11/03/2018 | 0:55|
 |Model Design|11/04/2018|1.07|
 |Model Design|11/05/2018|1.57|
-|Total|5.15|
+|**Total**||**5.15**|
