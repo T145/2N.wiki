@@ -6,7 +6,7 @@ This is the central model class which consists of the actual game state.This cla
 * **Tiles:** Holds all the tiles on the game board
 #### Methods
 * **PlaceTiles:** Generates all the tiles to be placed on the game board.
-* **ShitTiles:** Shifts the tiles to what ever direction specified by player input and updates the model.
+* **Shiftiles:** Shifts the tiles to what ever direction specified by player input and updates the model.
 * **Save:** Pauses the game and saves the current game state.
 * **Load:** Retrieves the saved game state and Loads it again.
 >## **CheatMode**
