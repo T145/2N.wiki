@@ -9,7 +9,8 @@
 | Difficulty levels | Required | Dorcas Lanyero| Not started |
 | Scores | Required | Dorcas Lanyero | Not started |
 | High scores | Required | Dorcas Lanyero | In progress |
-| Basic game play | Required | Matthew Miller & Taylor Shuler | In progress |
+| Game play (HoloLens) | Required |Taylor Shuler | In progress |
+| Game play (Xamarin Forms) | Required |Matthew Miller | Not Started |
 | Sound effects | Optional | Matthew Miller | Not started |
 | Cheat mode | Required | Matthew Miller | Not started |
 | Game save/load | Required | Taylor Shuler | In progress| 
@@ -32,6 +33,8 @@
 | Combo tiles | Optional | Matthew Miller | Not started |
 | Tile shapes | Optional | Dorcas Lanyero | Not started |
 | Dark theme | Optional | Taylor Shuler | Not started |
+|Title Screen (HoloLens) | Optional | Taylor Shuler | Not started |
+| High Score Screen (HoloLens)| Optional | Taylor Shuler | Not started |
 >**Due**
 >11/30/2018
 >10:00pm
