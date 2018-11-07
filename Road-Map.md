@@ -33,8 +33,8 @@
 | Combo tiles | Optional | Matthew Miller | Not started |
 | Tile shapes | Optional | Dorcas Lanyero | Not started |
 | Dark theme | Optional | Taylor Shuler | Not started |
-|Title Screen (HoloLens) | Optional | Taylor Shuler | Not started |
-| High Score Screen (HoloLens)| Optional | Taylor Shuler | Not started |
+|Title screen (HoloLens) | Optional | Taylor Shuler | Not started |
+| High score screen (HoloLens)| Optional | Taylor Shuler | Not started |
 >**Due**
 >11/30/2018
 >10:00pm
