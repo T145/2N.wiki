@@ -7,3 +7,8 @@
 | 11/3 | Game Specification | 0:47 |
 | 11/4 | Game Sketches | 1:00 |
 | 11/4 | Game Specification | 0:45 |
+
+| Resource | Nature of Help | Time Spent |
+|----------|----------------|------------|
+| https://stackoverflow.com/questions/24929977/add-a-child-to-the-parent-on-button-click-xamarin-forms | How to add element to root of page | 5 min |
+| https://docs.microsoft.com/en-us/xamarin/xamarin-forms/user-interface/images?tabs=windows | Where to put images in project | 1 min |
