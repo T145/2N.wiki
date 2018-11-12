@@ -13,3 +13,4 @@
 | https://stackoverflow.com/questions/24929977/add-a-child-to-the-parent-on-button-click-xamarin-forms | How to add element to root of page | 5 min |
 | https://docs.microsoft.com/en-us/xamarin/xamarin-forms/user-interface/images?tabs=windows | Where to put images in project | 1 min |
 | https://docs.microsoft.com/en-us/xamarin/xamarin-forms/user-interface/layouts/grid | General Grid Information | 10 min |
+| David Polar | Helped solve label on top of image issue | 2 min |
