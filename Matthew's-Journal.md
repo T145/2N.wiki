@@ -14,3 +14,4 @@
 | https://docs.microsoft.com/en-us/xamarin/xamarin-forms/user-interface/images?tabs=windows | Where to put images in project | 1 min |
 | https://docs.microsoft.com/en-us/xamarin/xamarin-forms/user-interface/layouts/grid | General Grid Information | 10 min |
 | David Polar | Helped solve label on top of image issue | 2 min |
+| https://docs.microsoft.com/en-us/xamarin/xamarin-forms/user-interface/layouts/absolute-layout | AbsoluteLayout Reference | 5 min |
