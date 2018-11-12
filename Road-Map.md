@@ -7,7 +7,7 @@
 | Scores | Required | Dorcas Lanyero | Not started |
 | High scores | Required | Dorcas Lanyero | In progress |
 | Game play (HoloLens) | Required |Taylor Shuler | In progress |
-| Game play (Xamarin Forms) | Required |Matthew Miller | Not Started |
+| Game play (Xamarin Forms) | Required |Matthew Miller | In Progress |
 | Game save/load | Required | Taylor Shuler | In progress| 
 >**Due**
 >11/12/2018
