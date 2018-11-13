@@ -7,6 +7,11 @@
 | 11/3 | Game Specification | 0:47 |
 | 11/4 | Game Sketches | 1:00 |
 | 11/4 | Game Specification | 0:45 |
+| **Alpha** | | **3:53** |
+| 11/9 | GamePage | 0:49 |
+| 11/10 | Game Screen | 0:47 |
+| 11/11 | Game Screen | 1:52 |
+| 11/12 | Game Screen | 0:25 |
 
 | Resource | Nature of Help | Time Spent |
 |----------|----------------|------------|
