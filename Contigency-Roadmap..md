@@ -8,7 +8,7 @@
 | High scores | Required | Dorcas Lanyero | In progress |
 | [Removed]Game play (HoloLens) | Required |Taylor Shuler | In progress |
 | Game play (Xamarin Forms) | Required |Matthew Miller | In Progress |
-| Game save/load | Required | Taylor Shuler | Done (just needs reworking before Beta) | 
+| [Discuss]Game save/load | Required | Taylor Shuler | Done (just needs reworking before Beta) | 
 >**Due**
 >11/12/2018
 >10:00pm
