@@ -4,7 +4,7 @@
 |**Feature**| **Type** |**Developer**|**Status**|
 |-----------|----------|-------------|----------|
 | Start screen | Required | Dorcas Lanyero | In progress |
-| Scores | Required | Dorcas Lanyero | Not started |
+| Scores | Required | Dorcas Lanyero |In progress |
 | High scores | Required | Dorcas Lanyero | In progress |
 | Game play (Xamarin Forms) | Required |Matthew Miller | In Progress |
 | Game save/load | Required | Taylor Shuler | Done (just needs reworking before Beta) | 
@@ -14,12 +14,12 @@
 ## Beta
 |**Feature**| **Type** |**Developer**|**Status**|
 |-----------|----------|-------------|----------|
-| Game timing| Required | Matthew Miller & Dorcas Lanyero| Not started |
-| Animated tiles | Required | Matthew Miller & Dorcas Lanyero | Not started |
+| Game timing| Required | Matthew Miller & Dorcas Lanyero| In progress |
+| Animated tiles | Required | Matthew Miller & Dorcas Lanyero | In progress |
 | Cheat mode | Required | Matthew Miller | Not started |
 | Difficulty levels | Required | Dorcas Lanyero| Not started |
-| About screen | Required | Dorcas Lanyero | Not started |
-| Help screen | Required | Dorcas Lanyero | Not started |
+| About screen | Required | Dorcas Lanyero | In progress |
+| Help screen | Required | Dorcas Lanyero | In progress|
 >**Due**
 >11/20/2018
 >10:00pm
