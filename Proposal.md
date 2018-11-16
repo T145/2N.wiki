@@ -49,7 +49,7 @@ This game will run on Windows 10 and will have a GUI interface using Xamarin for
 
  
 ## Features
-### C-level
+### B-level
 * Basic Functionality
     * Scores
     * Start screen
@@ -61,12 +61,12 @@ This game will run on Windows 10 and will have a GUI interface using Xamarin for
     * High score
     * Basic game play
     * Help screen
-### B-level
+
+### A-level
 * Timing the game
 * Animated tile movement
-### A-level
-* HoloLens version of the game 
-### Bonus
+
+ ### Bonus
 * Dark theme
 * Tile shapes
 * Combo tiles
