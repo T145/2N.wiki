@@ -6,7 +6,6 @@
 | Start screen | Required | Dorcas Lanyero | In progress |
 | Scores | Required | Dorcas Lanyero | Not started |
 | High scores | Required | Dorcas Lanyero | In progress |
-| Game play (HoloLens) | Required |Taylor Shuler | In progress |
 | Game play (Xamarin Forms) | Required |Matthew Miller | In Progress |
 | Game save/load | Required | Taylor Shuler | Done (just needs reworking before Beta) | 
 >**Due**
@@ -17,7 +16,6 @@
 |-----------|----------|-------------|----------|
 | Game timing| Required | Matthew Miller & Dorcas Lanyero| Not started |
 | Animated tiles | Required | Matthew Miller & Dorcas Lanyero | Not started |
-| HoloLens version | Required | Taylor Shuler | In progress|
 | Cheat mode | Required | Matthew Miller | Not started |
 | Difficulty levels | Required | Dorcas Lanyero| Not started |
 | About screen | Required | Dorcas Lanyero | Not started |
@@ -32,9 +30,6 @@
 | Combo tiles | Optional | Matthew Miller | Not started |
 | Sound effects | Optional | Matthew Miller | Not started |
 | Tile shapes | Optional | Dorcas Lanyero | Not started |
-| Dark theme | Optional | Taylor Shuler | Not started |
-|Title screen (HoloLens) | Optional | Taylor Shuler | Not started |
-| High score screen (HoloLens)| Optional | Taylor Shuler | Not started |
 >**Due**
 >11/30/2018
 >10:00pm
