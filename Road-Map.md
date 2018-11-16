@@ -14,8 +14,8 @@
 ## Beta
 |**Feature**| **Type** |**Developer**|**Status**|
 |-----------|----------|-------------|----------|
-| Game timing| Required | Matthew Miller & Dorcas Lanyero| In progress |
-| Animated tiles | Required | Matthew Miller & Dorcas Lanyero | In progress |
+| Game timing| Required | Matthew Miller & Dorcas Lanyero| Not Started |
+| Animated tiles | Required | Matthew Miller & Dorcas Lanyero | Not Started |
 | Cheat mode | Required | Matthew Miller | Not started |
 | Difficulty levels | Required | Dorcas Lanyero| Not started |
 | About screen | Required | Dorcas Lanyero | In progress |
