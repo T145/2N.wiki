@@ -7,7 +7,7 @@
 | Scores | Required | Dorcas Lanyero |In progress |
 | High scores | Required | Dorcas Lanyero | In progress |
 | Game play (Xamarin Forms) | Required |Matthew Miller | In Progress |
-| Game save/load | Required | Taylor Shuler | Done (just needs reworking before Beta) | 
+| Game save/load | Required | Matthew Miller and Dorcas Lanyero | Done (just needs reworking before Beta) | 
 >**Due**
 >11/12/2018
 >10:00pm
