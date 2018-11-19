@@ -21,3 +21,4 @@
 | David Polar | Helped solve label on top of image issue | 2 min |
 | https://docs.microsoft.com/en-us/xamarin/xamarin-forms/user-interface/layouts/absolute-layout | AbsoluteLayout Reference | 5 min |
 | https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/keywords/abstract | General info on Abstract classes | 5 min |
+| https://docs.microsoft.com/en-us/dotnet/api/system.linq.enumerable.all?view=netframework-4.7.2 | Quick help with what the All() method does | 2 min |
