@@ -25,3 +25,5 @@
 | https://docs.microsoft.com/en-us/dotnet/api/Xamarin.Forms.Grid.SetRow?view=xamarin-forms | Moving elements in a grid | 20 min |
 | https://docs.microsoft.com/en-us/dotnet/api/system.linq.enumerable?view=netframework-4.7.2 | Help with ElementAt() | 5 min |
 | Joanna Madanat | Explained the formula for finding the index of an element in a flattened grid | 1 min |
+| https://docs.microsoft.com/en-us/dotnet/api/system.timespan.tostring?view=netframework-4.7.2#System_TimeSpan_ToString_System_String_ | TimeSpan.ToString() | 5 min |
+| https://docs.microsoft.com/en-us/dotnet/standard/base-types/standard-timespan-format-strings?view=netframework-4.7.2 | TimeSpan.ToString formats | 2 min |
