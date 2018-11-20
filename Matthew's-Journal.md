@@ -24,3 +24,4 @@
 | https://docs.microsoft.com/en-us/dotnet/api/system.linq.enumerable.all?view=netframework-4.7.2 | Quick help with what the All() method does | 2 min |
 | https://docs.microsoft.com/en-us/dotnet/api/Xamarin.Forms.Grid.SetRow?view=xamarin-forms | Moving elements in a grid | 20 min |
 | https://docs.microsoft.com/en-us/dotnet/api/system.linq.enumerable?view=netframework-4.7.2 | Help with ElementAt() | 5 min |
+| Joanna Madanat | Explained the formula for finding the index of an element in a flattened grid | 1 min |
