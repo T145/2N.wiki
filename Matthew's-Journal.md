@@ -29,3 +29,4 @@
 | https://docs.microsoft.com/en-us/dotnet/standard/base-types/standard-timespan-format-strings?view=netframework-4.7.2 | TimeSpan.ToString formats | 2 min |
 | https://docs.microsoft.com/en-us/dotnet/api/system.timespan.parse?view=netframework-4.7.2 | Parsing TimeSpan from string | 1 min |
 | https://docs.microsoft.com/en-us/dotnet/api/system.int32.minvalue?view=netframework-4.7.2 | Min value of an integer | 2 min |
+| Eric Miller | More help with GetIndex() | 2 min |
