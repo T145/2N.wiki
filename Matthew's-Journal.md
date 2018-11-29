@@ -30,3 +30,4 @@
 | https://docs.microsoft.com/en-us/dotnet/api/system.timespan.parse?view=netframework-4.7.2 | Parsing TimeSpan from string | 1 min |
 | https://docs.microsoft.com/en-us/dotnet/api/system.int32.minvalue?view=netframework-4.7.2 | Min value of an integer | 2 min |
 | Eric Miller | More help with GetIndex() | 2 min |
+| https://docs.microsoft.com/en-us/dotnet/api/Xamarin.Forms.VisualElement.IsVisible?view=xamarin-forms | Element visibility | 2 min |
