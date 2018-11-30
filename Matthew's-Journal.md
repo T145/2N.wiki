@@ -31,3 +31,6 @@
 | https://docs.microsoft.com/en-us/dotnet/api/system.int32.minvalue?view=netframework-4.7.2 | Min value of an integer | 2 min |
 | Eric Miller | More help with GetIndex() | 2 min |
 | https://docs.microsoft.com/en-us/dotnet/api/Xamarin.Forms.VisualElement.IsVisible?view=xamarin-forms | Element visibility | 2 min |
+| https://docs.microsoft.com/en-us/dotnet/api/Xamarin.Forms.Grid.GetRow?view=xamarin-forms | Query row of element | 1 min |
+| https://docs.microsoft.com/en-us/dotnet/api/Xamarin.Forms.Element.Parent?view=xamarin-forms | Element Parent | 1 min |
+| https://docs.microsoft.com/en-us/dotnet/api/xamarin.forms.entry?view=xamarin-forms | Entry element | 2 min |
