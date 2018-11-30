@@ -34,3 +34,7 @@
 | https://docs.microsoft.com/en-us/dotnet/api/Xamarin.Forms.Grid.GetRow?view=xamarin-forms | Query row of element | 1 min |
 | https://docs.microsoft.com/en-us/dotnet/api/Xamarin.Forms.Element.Parent?view=xamarin-forms | Element Parent | 1 min |
 | https://docs.microsoft.com/en-us/dotnet/api/xamarin.forms.entry?view=xamarin-forms | Entry element | 2 min |
+| https://docs.microsoft.com/en-us/dotnet/api/xamarin.forms.view.gesturerecognizers?view=xamarin-forms | GestureRecognizer for tap | 10 min |
+| https://docs.microsoft.com/en-us/dotnet/api/xamarin.forms.layout-1.children?view=xamarin-forms#Xamarin_Forms_Layout_1_Children | Query Children | 1 min |
+| https://docs.microsoft.com/en-us/dotnet/api/xamarin.forms.tapgesturerecognizer.commandparameter?view=xamarin-forms#Xamarin_Forms_TapGestureRecognizer_CommandParameter | Tap command | 1 min |
+| https://forums.xamarin.com/discussion/23697/tapgesturerecognizer-is-obsolete | Help with the Command property | 2 min |
