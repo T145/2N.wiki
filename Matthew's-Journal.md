@@ -38,3 +38,4 @@
 | https://docs.microsoft.com/en-us/dotnet/api/xamarin.forms.layout-1.children?view=xamarin-forms#Xamarin_Forms_Layout_1_Children | Query Children | 1 min |
 | https://docs.microsoft.com/en-us/dotnet/api/xamarin.forms.tapgesturerecognizer.commandparameter?view=xamarin-forms#Xamarin_Forms_TapGestureRecognizer_CommandParameter | Tap command | 1 min |
 | https://forums.xamarin.com/discussion/23697/tapgesturerecognizer-is-obsolete | Help with the Command property | 2 min |
+| https://forums.xamarin.com/discussion/42393/need-to-add-rows-dynamically-in-a-grid | dynamic size grid | 3 min |
