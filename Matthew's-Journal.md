@@ -1,4 +1,10 @@
-Total Time Spent: 33:09
+| Stage | Time Spent |
+|-------|----------|
+| Alpha | 10:15:25 |
+| Beta  | 13:21:10 |
+| RC    | 8:51:46  |
+| Final | 8:47:02  |
+| Total | 41:15:23 |
 
 | Resource | Nature of Help | Time Spent |
 |----------|----------------|------------|
